@@ -1,0 +1,10 @@
+Student_ID,Name,Age,Gender,Department,Marks,Attendance,City
+101,Arun,21,Male,Computer Science,85.0,92.0,Chennai
+102,Priya,22,Female,IT,90.0,95.0,Coimbatore
+103,Rahul,20,Male,Computer Science,85.0,78.0,Chennai
+104,Divya,21,Female,IT,88.0,91.0,Chennai
+106,Anu,22,Female,Computer Science,95.0,98.0,Coimbatore
+108,Sneha,20,Female,Mechanical,82.0,89.0,Madurai
+109,Arun,21,Male,Computer Science,85.0,92.0,Chennai
+111,Meena,22,Female,Computer Science,91.0,89.0,Coimbatore
+112,John,21,Male,Mechanical,76.0,85.0,Salem
